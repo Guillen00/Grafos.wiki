@@ -1,6 +1,6 @@
-Proyecto-2-segundo-Semestre wiki!
+Proyecto-3-segundo-Semestre wiki!
 
- **_Graph API & Visualizer _**
+ **_Graph API & Visualizer_**
 
 ***
 
