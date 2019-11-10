@@ -1,4 +1,5 @@
 **Grafos**
+
 Los grafos serán la estructura fundamental en la cual estará basado el proyecto, ya que estos serán los encargados de almacenar toda la información a utilizar. Básicamente, Un grafo es un tipo de árbol, que consiste en un conjunto de nodos (también llamados vértices) y un conjunto de arcos (aristas) que establecen relaciones entre nodos. Este puede ser implementado mediante una matriz o una lista enlazada. En este caso lo implementaremos mediante listas enlazadas
 
 **Listas Enlazadas**
