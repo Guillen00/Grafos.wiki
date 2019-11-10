@@ -5,6 +5,7 @@ Objetivo: modelar grafos para el análisis criminológico de casos.
 * (1)eliminar nodos al grafo
 * (1)agregar aristas al grafo
 * (1)eliminar aristas al grafo
+* (1)crear archivo csv con los datos del grafo
 
 **2-Como usuario quiero poder actualizar el grafo.**
 * (1)Actualizar nodos del grafo
