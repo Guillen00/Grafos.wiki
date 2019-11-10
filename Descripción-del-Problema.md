@@ -2,6 +2,7 @@ El OIJ ha solicitado el diseño y la implementación de un REST API que les perm
 modelar grafos para el análisis criminológico de casos. El OIJ busca utilizar este API como la capa
 fundamental de sus sistemas.
 
+El API debe almacenar todo en memoria, no se requiere almacenar datos en archivos. 
 Como parte del trabajo, se deberá implementar una aplicación a manera de PoC para el OIJ. Deberá desarrollar
 una aplicación web que permite importar un archivo CSV y construir el grafo implícito en el archivo utilizando
 el API. Debe verse el grafo visualmente utilizando alguna biblioteca en JS para este propósito.
