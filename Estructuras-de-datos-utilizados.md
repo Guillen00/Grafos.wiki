@@ -6,6 +6,8 @@ Los grafos serán la estructura fundamental en la cual estará basado el proyect
 
 En el caso de la lista es una estructura de suma prioridad en el desarrollo del programa ya que como se dijo anteriormente, implementaremos los grafos mediante listas, puesto que nos resulta mas cómodo. Así, los nodos representaran a cada uno de los teléfonos, mientras que las aristas que los unen representaran la duración de cada llamada
 
+**Documento csv**
+Los archivos CSV (del inglés comma-separated values) son un tipo de documento en formato abierto sencillo para representar datos en forma de tabla, en las que las columnas se separan por comas y las filas por saltos de línea. Este será usado para almacenar los datos del grafo, para luego ser importado desde la página web para su posterior visualización en ella. 
 
 **Patrón de diseño**
 
