@@ -1,4 +1,4 @@
-**Algoritmo de comparación **
+**Algoritmo de comparación**
 
 Se utiliza un algoritmo que compara varios strings y luego saca el índice del string que se compara y se guarda en una lista, y así es como se realiza el proceso para sacar las aristas de los grafos. 
 
