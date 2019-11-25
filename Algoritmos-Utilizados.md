@@ -1,7 +1,8 @@
-**Algoritmo de ordenamiento QuickSort**
+**Algoritmo de comparación **
 
-Es un algoritmo basado en la técnica de divide y vencerás, que permite, en promedio, ordenar n elementos en un tiempo proporcional a n log n. Este será utilizado para organizar de una mejor manera los datos ingresados en los grafos para posteriormente realizar su visualizacion.
+Se utiliza un algoritmo que compara varios strings y luego saca el índice del string que se compara y se guarda en una lista, y así es como se realiza el proceso para sacar las aristas de los grafos. 
 
-**Algoritmo de ordenamiento Burbuja**
+**Algoritmo de dijkstra**
 
-Funciona revisando cada elemento de la lista que va a ser ordenada con el siguiente, intercambiándolos de posición si están en el orden equivocado. Es necesario revisar varias veces toda la lista hasta que no se necesiten más intercambios, lo cual significa que la lista está ordenada. Este tambien será utilizado para organizar de una mejor manera los datos ingresados en los grafos para posteriormente realizar su visualizacion.
+El algoritmo de Dijkstra, también llamado algoritmo de caminos mínimos, es un algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los vértices en un grafo que tiene pesos en cada arista. 
+La idea en este algoritmo consiste en ir explorando todos los caminos más cortos que parten del vértice origen y que llevan a todos los demás vértices; cuando se obtiene el camino más corto desde el vértice origen hasta el resto de los vértices que componen el grafo, el algoritmo se detiene. 
